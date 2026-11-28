@@ -5,8 +5,8 @@ description = "A Home Assistant integration for Hearth; room-based comfort for t
 readme = "README.md"
 license = "MIT"
 keywords = ["home-assistant", "hacs", "hearth", "thermostat", "climate", "room-sensors", "matter"]
-authors = [{ name = "Alex Laird", email = "contact@alexlaird.com" }]
-maintainers = [{ name = "Alex Laird", email = "contact@alexlaird.com" }]
+authors = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
+maintainers = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
 requires-python = ">=3.13.2"
 dependencies = [
     "pyhearth==1.1.2"

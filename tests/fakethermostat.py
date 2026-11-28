@@ -1,4 +1,4 @@
-__copyright__ = "Copyright (c) 2026 Alex Laird"
+__copyright__ = "Copyright (c) 2026 Inert Labs, LLC"
 __license__ = "MIT"
 
 from typing import Any
