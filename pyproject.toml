@@ -34,10 +34,10 @@ dev = [
 ]
 
 [project.urls]
-Changelog = "https://github.com/alexdlaird/ha-hearth/blob/main/CHANGELOG.md"
-Documentation = "https://github.com/alexdlaird/ha-hearth#readme"
+Changelog = "https://github.com/inertlabs/ha-hearth/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/inertlabs/ha-hearth#readme"
 Sponsor = "https://github.com/sponsors/alexdlaird"
-"Source Code" = "https://github.com/alexdlaird/ha-hearth"
+"Source Code" = "https://github.com/inertlabs/ha-hearth"
 
 [tool.setuptools]
 packages = []

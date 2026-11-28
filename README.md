@@ -1,10 +1,10 @@
-<p align="center"><img alt="ha-hearth - A Home Assistant integration for Hearth" src="https://raw.githubusercontent.com/alexdlaird/ha-hearth/main/docs/logo.png" /></p>
+<p align="center"><img alt="ha-hearth - A Home Assistant integration for Hearth" src="https://raw.githubusercontent.com/inertlabs/ha-hearth/main/docs/logo.png" /></p>
 
-[![Version](https://img.shields.io/github/v/release/alexdlaird/ha-hearth)](https://github.com/alexdlaird/ha-hearth/releases)
+[![Version](https://img.shields.io/github/v/release/inertlabs/ha-hearth)](https://github.com/inertlabs/ha-hearth/releases)
 [![HACS](https://img.shields.io/badge/HACS-Default-41BDF5)](https://hacs.xyz)
-[![Coverage](https://img.shields.io/codecov/c/github/alexdlaird/ha-hearth)](https://codecov.io/gh/alexdlaird/ha-hearth)
-[![Build](https://img.shields.io/github/actions/workflow/status/alexdlaird/ha-hearth/build.yml)](https://github.com/alexdlaird/ha-hearth/actions/workflows/build.yml)
-[![GitHub License](https://img.shields.io/github/license/alexdlaird/ha-hearth)](https://github.com/alexdlaird/ha-hearth/blob/main/LICENSE)
+[![Coverage](https://img.shields.io/codecov/c/github/inertlabs/ha-hearth)](https://codecov.io/gh/inertlabs/ha-hearth)
+[![Build](https://img.shields.io/github/actions/workflow/status/inertlabs/ha-hearth/build.yml)](https://github.com/inertlabs/ha-hearth/actions/workflows/build.yml)
+[![GitHub License](https://img.shields.io/github/license/inertlabs/ha-hearth)](https://github.com/inertlabs/ha-hearth/blob/main/LICENSE)
 
 `ha-hearth` is a Home Assistant integration for [Hearth](https://www.meethearth.app). It sends Hearth the room sensors
 (and, optionally, the thermostat) that Home Assistant already has, and applies any thermostat settings Hearth
@@ -61,7 +61,7 @@ logger:
 ## Contributing
 
 If you would like to get involved, be sure to review
-the [Contribution Guide](https://github.com/alexdlaird/ha-hearth/blob/main/CONTRIBUTING.rst).
+the [Contribution Guide](https://github.com/inertlabs/ha-hearth/blob/main/CONTRIBUTING.rst).
 
 Want to contribute financially? If you've found `ha-hearth` useful, [sponsorship](https://github.com/sponsors/alexdlaird)
 would also be greatly appreciated!
