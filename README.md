@@ -65,3 +65,4 @@ the [Contribution Guide](https://github.com/inertlabs/ha-hearth/blob/main/CONTRI
 
 Want to contribute financially? If you've found `ha-hearth` useful, [sponsorship](https://github.com/sponsors/alexdlaird)
 would also be greatly appreciated!
+
