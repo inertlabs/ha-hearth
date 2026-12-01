@@ -30,7 +30,7 @@ jobs:
       bump_type: ${{ inputs.bump_type }}
       version_file: 'custom_components/hearth/manifest.json'
       version_pattern: 's/"version": ".*"/"version": "${VERSION}"/'
-      repo_slug: alexdlaird/ha-hearth
+      repo_slug: ${{ github.repository }}
     secrets:
-      bot_app_id: ${{ secrets.RELEASE_BOT_APP_ID }}
-      bot_private_key: ${{ secrets.RELEASE_BOT_PRIVATE_KEY }}
+      bot_app_id: ${{ secrets.HELIUM_BOT_APP_ID }}
+      bot_private_key: ${{ secrets.HELIUM_BOT_PRIVATE_KEY }}

@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2026 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 from homeassistant.const import __version__ as ha_version
 from homeassistant.core import HomeAssistant

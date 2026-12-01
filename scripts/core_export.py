@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2026 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 import argparse
 import ast
@@ -98,7 +97,7 @@ def _core_manifest(path: Path) -> str:
 
 
 def _core_module(text: str, docstring: str) -> str:
-    text = re.sub(r'\A__copyright__ = "[^"]*"\n__license__ = "[^"]*"\n\n?', "", text)
+    text = re.sub(r"\A# SPDX-License-Identifier: MIT\n\n?", "", text)
     return f'"""{docstring}"""\n\n{_summary_on_first_line(_named_docstrings(text))}'
 
 

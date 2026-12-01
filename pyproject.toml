@@ -5,11 +5,11 @@ description = "A Home Assistant integration for Hearth; room-based comfort for t
 readme = "README.md"
 license = "MIT"
 keywords = ["home-assistant", "hacs", "hearth", "thermostat", "climate", "room-sensors", "matter"]
-authors = [{ name = "Alex Laird", email = "contact@alexlaird.com" }]
-maintainers = [{ name = "Alex Laird", email = "contact@alexlaird.com" }]
+authors = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
+maintainers = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
 requires-python = ">=3.13.2"
 dependencies = [
-    "pyhearth==1.1.0"
+    "pyhearth==1.1.2"
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -34,10 +34,10 @@ dev = [
 ]
 
 [project.urls]
-Changelog = "https://github.com/alexdlaird/ha-hearth/blob/main/CHANGELOG.md"
-Documentation = "https://github.com/alexdlaird/ha-hearth#readme"
+Changelog = "https://github.com/inertlabs/ha-hearth/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/inertlabs/ha-hearth#readme"
 Sponsor = "https://github.com/sponsors/alexdlaird"
-"Source Code" = "https://github.com/alexdlaird/ha-hearth"
+"Source Code" = "https://github.com/inertlabs/ha-hearth"
 
 [tool.setuptools]
 packages = []
