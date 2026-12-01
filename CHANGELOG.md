@@ -4,7 +4,13 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/inertlabs/ha-hearth/compare/1.1.5...HEAD)
+## [Unreleased](https://github.com/inertlabs/ha-hearth/compare/1.1.6...HEAD)
+
+## [1.1.6](https://github.com/inertlabs/ha-hearth/compare/1.1.5...1.1.6) - 2026-12-01
+
+### Fixed
+
+- Stability and bug fixes.
 
 ## [1.1.5](https://github.com/inertlabs/ha-hearth/compare/1.1.4...1.1.5) - 2026-11-07
 
