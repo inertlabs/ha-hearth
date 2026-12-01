@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2026 Inert Labs, LLC"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 from collections.abc import Callable
 from dataclasses import dataclass

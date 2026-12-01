@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2026 Inert Labs, LLC"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 from dataclasses import asdict
 from typing import TYPE_CHECKING, Any

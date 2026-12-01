@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2026 Inert Labs, LLC"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 __muppets__ = "no strings attached"
 
 from homeassistant.config_entries import ConfigEntry
