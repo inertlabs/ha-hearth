@@ -2,7 +2,7 @@
 
 SHELL := /usr/bin/env bash
 PYTHON_BIN ?= python
-PROJECT_VENV ?= venv
+PROJECT_VENV ?= .venv
 HA_TEST_HARNESS ?=
 
 all: check test

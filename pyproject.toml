@@ -47,7 +47,7 @@ junit_family = "legacy"
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
 addopts = [
-    "--ignore=venv",
+    "--ignore=.venv",
     "--durations=0",
     "--durations-min=2",
     "--junitxml=build/test-results/junit.xml"
@@ -55,7 +55,7 @@ addopts = [
 
 [tool.coverage.run]
 omit = [
-    "venv/**",
+    ".venv/**",
     "*/tests/**"
 ]
 
@@ -85,4 +85,4 @@ mypy_path = "."
 [tool.flake8]
 max-line-length = 119
 statistics = true
-exclude = "venv/*,build/*,dist/*,.egg-info/*"
+exclude = ".venv/*,build/*,dist/*,.egg-info/*"
