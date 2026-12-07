@@ -9,7 +9,7 @@ authors = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
 maintainers = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
 requires-python = ">=3.13.2"
 dependencies = [
-    "pyhearth==1.1.2"
+    "pyhearth==1.1.4"
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
