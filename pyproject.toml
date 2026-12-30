@@ -26,6 +26,7 @@ classifiers = [
 [project.optional-dependencies]
 dev = [
     "pytest-homeassistant-custom-component==0.13.357; python_version >= '3.14'",
+    "habluetooth==6.26.5; python_version >= '3.14'",
     "coverage[toml]",
     "flake8",
     "flake8-pyproject",
